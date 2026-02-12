@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Cliente">
+        <div class="slds-p-around_medium slds-text-align_center">
+
+            <p class="slds-text-heading_medium slds-m-bottom_medium">
+                {nomeCliente}
+            </p>
+
+            <template if:true={medalhaUrl}>
+                <img
+                    src={medalhaUrl}
+                    alt="Medalha do Cliente"
+                    width="120"
+                />
+            </template>
+
+            <template if:false={medalhaUrl}>
+                <p class="slds-text-body_small">
+                    Tipo de cliente não definido
+                </p>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>
